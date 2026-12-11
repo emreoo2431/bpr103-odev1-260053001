@@ -1,0 +1,39 @@
+/* ===== 1. DEĞİŞKENLER ===== */
+:root {
+  --lacivert: #1F2A44;
+  --limon: #E9D758;
+  --arka-plan: #F7F7F2;
+  --gri-mavi: #6B7A8F;
+  --yazi: #1F2A44;
+  --beyaz: #FFFFFF;
+  --kenar-bosluk: 1rem;
+  --kose: 8px;
+}
+
+/* ===== 2. TEMEL AYARLAR ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--arka-plan);
+  color: var(--yazi);
+  font-size: 1rem;
+}
+
+/* ===== 3. ÜST ÇUBUK ===== */
+header {
+  background-color: var(--lacivert);
+  padding: var(--kenar-bosluk);
+}
+
+header a {
+  color: var(--beyaz);
+  text-decoration: none;
+  margin-right: 1rem;
+}
+
+header a.aktif {
+  color: var(--limon);
+}
