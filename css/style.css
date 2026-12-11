@@ -15,8 +15,8 @@
   box-sizing: border-box;
 }
 
-body { 
- font-family: "Nunito", sans-serif;
+body {
+  font-family: "Nunito", sans-serif;
   margin: 0;
   background-color: var(--arka-plan);
   color: var(--yazi);
@@ -34,20 +34,22 @@ header {
   align-items: center;
 }
 
-header a {ß
+header a {
   color: var(--beyaz);
   text-decoration: none;
   margin-right: 1rem;
 }
 
 header a.aktif {
-    header a:hover,
+  color: var(--limon);
+}
+
+header a:hover,
 header a:focus {
   color: var(--limon);
   text-decoration: underline;
 }
-  color: var(--limon);
-}
+
 h1, h2, h3 {
   font-family: "Lora", serif;
 }
