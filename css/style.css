@@ -15,7 +15,8 @@
   box-sizing: border-box;
 }
 
-body {  font-family: "Nunito", sans-serif;
+body { 
+ font-family: "Nunito", sans-serif;
   margin: 0;
   background-color: var(--arka-plan);
   color: var(--yazi);
@@ -26,15 +27,25 @@ body {  font-family: "Nunito", sans-serif;
 header {
   background-color: var(--lacivert);
   padding: var(--kenar-bosluk);
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
-header a {
+header a {ß
   color: var(--beyaz);
   text-decoration: none;
   margin-right: 1rem;
 }
 
 header a.aktif {
+    header a:hover,
+header a:focus {
+  color: var(--limon);
+  text-decoration: underline;
+}
   color: var(--limon);
 }
 h1, h2, h3 {
