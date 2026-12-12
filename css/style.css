@@ -59,6 +59,13 @@ main {
   margin: 0 auto;
   padding: var(--kenar-bosluk);
 }
+/* ===== 4. ALT BİLGİ ===== */
+footer {
+  background-color: var(--lacivert);
+  color: var(--beyaz);
+  text-align: center;
+  padding: var(--kenar-bosluk);
+}
 /* ===== 5. ANA SAYFA ===== */
 .karsilama {
   text-align: center;
@@ -98,11 +105,4 @@ main {
   .kartlar {
     grid-template-columns: repeat(3, 1fr);
   }
-}
-/* ===== 4. ALT BİLGİ ===== */
-footer {
-  background-color: var(--lacivert);
-  color: var(--beyaz);
-  text-align: center;
-  padding: var(--kenar-bosluk);
 }
