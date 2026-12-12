@@ -59,7 +59,46 @@ main {
   margin: 0 auto;
   padding: var(--kenar-bosluk);
 }
+/* ===== 5. ANA SAYFA ===== */
+.karsilama {
+  text-align: center;
+  padding: 3rem 1rem;
+}
 
+.buton {
+  display: inline-block;
+  background-color: var(--limon);
+  color: var(--lacivert);
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--kose);
+  text-decoration: none;
+  font-weight: 700;
+  margin: 0.5rem;
+}
+
+.buton:hover,
+.buton:focus {
+  background-color: var(--lacivert);
+  color: var(--limon);
+}
+
+.kartlar {
+  display: grid;
+  gap: 1rem;
+}
+
+.kart {
+  background-color: var(--beyaz);
+  padding: var(--kenar-bosluk);
+  border-radius: var(--kose);
+  border-top: 4px solid var(--limon);
+}
+
+@media (min-width: 768px) {
+  .kartlar {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
 /* ===== 4. ALT BİLGİ ===== */
 footer {
   background-color: var(--lacivert);
