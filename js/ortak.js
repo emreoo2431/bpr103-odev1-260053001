@@ -23,3 +23,9 @@ temaButonu.addEventListener("click", function () {
 });
 
 temayiUygula(localStorage.getItem("tema"));
+const menuButonu = document.querySelector(".menu-butonu");
+const menu = document.querySelector("nav");
+
+menuButonu.addEventListener("click", function () {
+  menu.classList.toggle("acik");
+});
