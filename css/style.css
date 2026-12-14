@@ -26,35 +26,6 @@ body {
   background-color: var(--arka-plan);
   color: var(--yazi);
   font-size: 1rem;
-  nav {
-  display: none;
-  width: 100%;
-}
-
-nav.acik {
-  display: flex;
-  flex-direction: column;
-}
-
-.menu-butonu {
-  background: none;
-  color: var(--beyaz);
-  border: 1px solid var(--beyaz);
-  padding: 0.5rem;
-  border-radius: var(--kose);
-  cursor: pointer;
-}
-
-@media (min-width: 768px) {
-  nav {
-    display: block;
-    width: auto;
-  }
-
-  .menu-butonu {
-    display: none;
-  }
-}
 }
 
 /* ===== 3. ÜST ÇUBUK ===== */
@@ -66,13 +37,13 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
 }
 
 header a {
   color: var(--beyaz);
   text-decoration: none;
   margin-right: 1rem;
-    flex-wrap: wrap;
 }
 
 header a.aktif {
@@ -107,6 +78,37 @@ main {
 .tema-butonu:focus {
   outline: 2px solid var(--beyaz);
 }
+
+nav {
+  display: none;
+  width: 100%;
+}
+
+nav.acik {
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-butonu {
+  background: none;
+  color: var(--beyaz);
+  border: 1px solid var(--beyaz);
+  padding: 0.5rem;
+  border-radius: var(--kose);
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  nav {
+    display: block;
+    width: auto;
+  }
+
+  .menu-butonu {
+    display: none;
+  }
+}
+
 /* ===== 4. ALT BİLGİ ===== */
 footer {
   background-color: var(--lacivert);
