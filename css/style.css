@@ -9,6 +9,11 @@
   --kenar-bosluk: 1rem;
   --kose: 8px;
 }
+body.koyu {
+  --arka-plan: #1F2A44;
+  --yazi: #F7F7F2;
+  --beyaz: #2C3A5C;
+}
 
 /* ===== 2. TEMEL AYARLAR ===== */
 * {
@@ -58,6 +63,19 @@ main {
   max-width: 1100px;
   margin: 0 auto;
   padding: var(--kenar-bosluk);
+}
+.tema-butonu {
+  background-color: var(--limon);
+  color: var(--lacivert);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: var(--kose);
+  cursor: pointer;
+}
+
+.tema-butonu:hover,
+.tema-butonu:focus {
+  outline: 2px solid var(--beyaz);
 }
 /* ===== 4. ALT BİLGİ ===== */
 footer {
