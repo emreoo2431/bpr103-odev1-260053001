@@ -25,7 +25,29 @@
   <main>
     <section>
       <h1>Menü</h1>
+
+      <div class="filtreler">
+        <button type="button" class="filtre-butonu" data-kategori="tumu">Tümü</button>
+        <button type="button" class="filtre-butonu" data-kategori="sicak-icecek">Sıcak içecekler</button>
+        <button type="button" class="filtre-butonu" data-kategori="soguk-icecek">Soğuk içecekler</button>
+        <button type="button" class="filtre-butonu" data-kategori="tatli">Tatlılar</button>
+        <button type="button" class="filtre-butonu" data-kategori="atistirmalik">Atıştırmalıklar</button>
+        <button type="button" class="vejetaryen-butonu">Yalnızca vejetaryen</button>
+        <label class="arama">Ürün ara
+          <input type="search" class="arama-kutusu" placeholder="Örn: kahve">
+        </label>
+      </div>
+
+      <p class="ozet"></p>
       <div class="urunler"></div>
+    </section>
+
+    <section class="sepet">
+      <h2>Sepetim</h2>
+      <p class="sepet-uyari"></p>
+      <ul class="sepet-listesi"></ul>
+      <p class="sepet-toplam"></p>
+      <button type="button" class="buton sepeti-bosalt">Sepeti boşalt</button>
     </section>
   </main>
 
