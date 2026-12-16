@@ -174,3 +174,31 @@ footer {
 .kapali-rozet {
   background-color: var(--kirmizi);
 }
+/* Menü sayfası */
+.urunler {
+  display: grid;
+  gap: 1rem;
+}
+
+.urun-karti {
+  background-color: var(--beyaz);
+  padding: var(--kenar-bosluk);
+  border-radius: var(--kose);
+}
+
+.fiyat {
+  font-weight: 700;
+  color: var(--gri-mavi);
+}
+
+@media (min-width: 768px) {
+  .urunler {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .urunler {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
