@@ -25,6 +25,50 @@
   <main>
     <section>
       <h1>İletişim</h1>
+      <div class="iletisim-bilgi">
+        <address>
+          <p><strong>Adres:</strong> Saray Mah. Sahil Yolu No: 12, Alanya / Antalya</p>
+          <p><strong>Telefon:</strong> <a href="tel:+902425550000">0242 555 00 00</a></p>
+          <p><strong>E-posta:</strong> <a href="mailto:merhaba@yakamozkafe.com">merhaba@yakamozkafe.com</a></p>
+        </address>
+        <p><strong>Çalışma saatleri:</strong> Her gün 08.00 – 23.00</p>
+      </div>
+    </section>
+
+    <section class="rezervasyon">
+      <h2>Masa ayırt</h2>
+      <ul class="hata-listesi"></ul>
+      <p class="basari-mesaji"></p>
+
+      <form class="rezervasyon-formu" novalidate>
+        <label for="ad-soyad">Ad soyad</label>
+        <input type="text" id="ad-soyad" name="adSoyad">
+
+        <label for="eposta">E-posta</label>
+        <input type="email" id="eposta" name="eposta">
+
+        <label for="tarih">Tarih</label>
+        <input type="date" id="tarih" name="tarih">
+
+        <label for="kisi-sayisi">Kişi sayısı (1–12)</label>
+        <input type="number" id="kisi-sayisi" name="kisiSayisi" min="1" max="12">
+
+        <label for="not-alani">Notunuz (isteğe bağlı)</label>
+        <textarea id="not-alani" name="not" rows="4" maxlength="200"></textarea>
+        <p class="sayac">0 / 200</p>
+
+        <label class="onay">
+          <input type="checkbox" id="onay" name="onay">
+          Bilgilerimin rezervasyon için kullanılmasını kabul ediyorum.
+        </label>
+
+        <button type="submit" class="buton">Gönder</button>
+      </form>
+    </section>
+
+    <section class="talepler">
+      <h2>Son taleplerim</h2>
+      <ul class="talep-listesi"></ul>
     </section>
   </main>
 
@@ -33,5 +77,6 @@
     <p>BPR103 Ödev 1 | Yunus Emre Unğan | 260053001</p>
   </footer>
     <script type="module" src="js/ortak.js"></script>
+    <script type="module" src="js/iletisim.js"></script>
 </body>
 </html>

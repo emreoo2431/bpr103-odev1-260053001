@@ -2,6 +2,10 @@ export function kartOlustur(urun) {
   const kart = document.createElement("article");
   kart.classList.add("urun-karti");
 
+  const resim = document.createElement("img");
+  resim.src = urun.gorsel;
+  resim.alt = urun.ad;
+
   const baslik = document.createElement("h2");
   baslik.textContent = urun.ad;
 
@@ -18,7 +22,7 @@ export function kartOlustur(urun) {
   buton.textContent = "Sepete ekle";
   buton.dataset.id = urun.id;
 
-  kart.append(baslik, aciklama, fiyat, buton);
+  kart.append(resim, baslik, aciklama, fiyat, buton);
   return kart;
 }
 

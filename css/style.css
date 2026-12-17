@@ -11,6 +11,7 @@
   --yesil: #2E8B57;
   --kirmizi: #C0392B;
   --beyaz-sabit: #FFFFFF;
+  --golge: rgba(31, 42, 68, 0.6);
 }
 body.koyu {
   --arka-plan: #1F2A44;
@@ -34,9 +35,11 @@ body {
 /* ===== 3. ÜST ÇUBUK ===== */
 header {
   background-color: var(--lacivert);
+  border-bottom: 3px solid var(--limon);
   padding: var(--kenar-bosluk);
   position: sticky;
   top: 0;
+  z-index: 10;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -122,7 +125,12 @@ footer {
 /* ===== 5. ANA SAYFA ===== */
 .karsilama {
   text-align: center;
-  padding: 3rem 1rem;
+  padding: 4rem 1rem;
+  color: var(--beyaz-sabit);
+  background-image: linear-gradient(var(--golge), var(--golge)), url("../img/kapak.jpg");
+  background-size: cover;
+  background-position: center;
+  border-radius: var(--kose);
 }
 
 .buton {
@@ -302,4 +310,189 @@ footer {
 .sepet-toplam {
   font-size: 1.25rem;
   font-weight: 700;
+}
+
+/* Kart görselleri (menü ve ana sayfa) */
+.urun-karti img,
+.kart img {
+  width: 100%;
+  height: 10rem;
+  object-fit: cover;
+  border-radius: var(--kose);
+}
+
+/* Günün önerisi */
+.gunun-onerisi {
+  text-align: center;
+}
+
+.oneri-kutusu {
+  max-width: 22rem;
+  margin: 0 auto;
+  text-align: left;
+}
+
+/* İletişim sayfası */
+.iletisim-bilgi,
+.rezervasyon,
+.talepler {
+  background-color: var(--beyaz);
+  padding: var(--kenar-bosluk);
+  border-radius: var(--kose);
+  margin-bottom: 1.5rem;
+}
+
+.iletisim-bilgi address {
+  font-style: normal;
+}
+
+.iletisim-bilgi a {
+  color: var(--yazi);
+}
+
+.rezervasyon-formu {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  max-width: 32rem;
+}
+
+.rezervasyon-formu input,
+.rezervasyon-formu textarea {
+  padding: 0.5rem;
+  border: 1px solid var(--gri-mavi);
+  border-radius: var(--kose);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.rezervasyon-formu input:focus,
+.rezervasyon-formu textarea:focus {
+  outline: 2px solid var(--limon);
+}
+
+.rezervasyon-formu .hatali {
+  border: 2px solid var(--kirmizi);
+}
+
+.rezervasyon-formu .onay {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sayac {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--gri-mavi);
+  text-align: right;
+}
+
+.hata-listesi {
+  color: var(--kirmizi);
+  font-weight: 700;
+}
+
+.basari-mesaji {
+  color: var(--yesil);
+  font-weight: 700;
+}
+
+.talep-listesi {
+  list-style: none;
+  padding: 0;
+}
+
+.talep-listesi li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--gri-mavi);
+}
+
+.talep-listesi span {
+  flex: 1;
+}
+
+.talep-listesi button {
+  background-color: var(--beyaz);
+  color: var(--kirmizi);
+  border: 1px solid var(--kirmizi);
+  border-radius: var(--kose);
+  padding: 0.4rem 0.8rem;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.talep-listesi button:hover,
+.talep-listesi button:focus {
+  background-color: var(--kirmizi);
+  color: var(--beyaz-sabit);
+}
+
+/* Hakkımızda sayfası */
+.hikaye-icerik {
+  display: grid;
+  gap: 1rem;
+}
+
+.tarihler {
+  background-color: var(--beyaz);
+  padding: var(--kenar-bosluk);
+  border-radius: var(--kose);
+  border-left: 4px solid var(--limon);
+}
+
+.galeri {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+}
+
+.galeri img {
+  width: 100%;
+  height: 10rem;
+  object-fit: cover;
+  border-radius: var(--kose);
+  transition: transform 0.3s;
+}
+
+.galeri img:hover {
+  transform: scale(1.05);
+}
+
+.ekip {
+  display: grid;
+  gap: 1rem;
+}
+
+.ekip-karti {
+  background-color: var(--beyaz);
+  padding: var(--kenar-bosluk);
+  border-radius: var(--kose);
+  text-align: center;
+}
+
+.ekip-karti img {
+  width: 8rem;
+  height: 8rem;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+main a {
+  color: var(--yazi);
+}
+
+@media (min-width: 768px) {
+  .hikaye-icerik {
+    grid-template-columns: 2fr 1fr;
+  }
+
+  .galeri,
+  .ekip {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
