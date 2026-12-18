@@ -47,7 +47,7 @@ header {
 }
 
 header a {
-  color: var(--beyaz);
+  color: var(--beyaz-sabit);
   text-decoration: none;
   margin-right: 1rem;
 }
@@ -82,7 +82,7 @@ main {
 
 .tema-butonu:hover,
 .tema-butonu:focus {
-  outline: 2px solid var(--beyaz);
+  outline: 2px solid var(--beyaz-sabit);
 }
 
 nav {
@@ -97,8 +97,8 @@ nav.acik {
 
 .menu-butonu {
   background: none;
-  color: var(--beyaz);
-  border: 1px solid var(--beyaz);
+  color: var(--beyaz-sabit);
+  border: 1px solid var(--beyaz-sabit);
   padding: 0.5rem;
   border-radius: var(--kose);
   cursor: pointer;
@@ -118,7 +118,7 @@ nav.acik {
 /* ===== 4. ALT BİLGİ ===== */
 footer {
   background-color: var(--lacivert);
-  color: var(--beyaz);
+  color: var(--beyaz-sabit);
   text-align: center;
   padding: var(--kenar-bosluk);
 }
